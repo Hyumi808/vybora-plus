@@ -8,7 +8,7 @@ window.VYBORA_CONFIG = {
   // Your public website address (keep the slash at the end).
   // If you move to Cloudflare Pages or your own domain, change this
   // AND the four "og:" lines near the top of index.html.
-  siteUrl: "https://hyumi808.github.io/vybora/",
+  siteUrl: "https://hyumi808.github.io/vybora-plus/",
 
   // ---- VYBORA+ unlock key -------------------------------------------
   // Paste the PUBLIC key from the Unlock Studio (owner-tools folder)

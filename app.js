@@ -62,7 +62,7 @@ const b64u = {
 };
 function siteUrl() {
   if (/^https?:$/.test(location.protocol)) return location.origin + location.pathname.replace(/[^/]*$/, '');
-  return safeUrl(CFG.siteUrl) || 'https://hyumi808.github.io/vybora/';
+  return safeUrl(CFG.siteUrl) || 'https://hyumi808.github.io/vybora-plus/';
 }
 const shortSite = () => siteUrl().replace(/^https?:\/\//, '').replace(/\/$/, '');
 const money = n => `${CFG.currency || '₱'}${n}`;
