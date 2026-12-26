@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VYBORA — Discover Your Digital Identity</title>
+<meta name="description" content="Who are you, really? Take the 2-minute VYBORA quiz, get your identity card, and see your Vibe Match with friends.">
+<meta name="theme-color" content="#090714">
+
+<!-- Facebook / Messenger link preview. If your site address changes, update these 4 lines. -->
+<meta property="og:url" content="https://hyumi808.github.io/vybora/">
+<meta property="og:image" content="https://hyumi808.github.io/vybora/og-image.png">
+<meta property="og:title" content="Who are you, really? Discover your VYBORA identity">
+<meta property="og:description" content="A 2-minute personality-inspired quiz. Get your identity card, check your Vibe Match with friends, and share your vibe.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VYBORA">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="VYBORA — Who are you, really? Twelve digital identities.">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Installable app -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="VYBORA">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="banners" class="banners"></div>
+
+<header class="topbar">
+  <button class="logo" id="logo" type="button" aria-label="VYBORA home">VYB<span>O</span>RA</button>
+  <div class="top-actions">
+    <button class="chip-btn hidden" id="installBtn" type="button">⤓ Install app</button>
+    <button class="plus-pill" id="plusPill" type="button">Get VYBORA+</button>
+  </div>
+</header>
+
+<main id="view" class="wrap" tabindex="-1" aria-live="polite"></main>
+
+<footer class="foot">
+  © <span id="year"></span> VYBORA · Discover your digital identity · <a href="privacy.html">Privacy &amp; Terms</a> · <a href="referral.html">Referral terms</a><br>
+  VYBORA is an entertainment experience — results are for fun, not a psychological assessment or diagnosis.
+</footer>
+
+<nav class="tabbar" id="tabbar" aria-label="Main">
+  <a href="#home" data-route="home"><span class="ti">✦</span><span>Home</span></a>
+  <a href="#today" data-route="today"><span class="ti">☀</span><span>Today</span></a>
+  <a href="#match" data-route="match"><span class="ti">❤</span><span>Match</span></a>
+  <a href="#quizzes" data-route="quizzes"><span class="ti">◈</span><span>Quizzes</span></a>
+  <a href="#plus" data-route="plus"><span class="ti">✚</span><span>Plus</span></a>
+</nav>
+
+<div id="modal-root"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<noscript><p class="wrap">VYBORA needs JavaScript turned on to run.</p></noscript>
+
+<script src="config.js"></script>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

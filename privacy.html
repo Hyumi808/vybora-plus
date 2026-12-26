@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Privacy &amp; Terms — VYBORA</title>
+<meta name="theme-color" content="#090714">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<style>
+  body{padding-bottom:30px}
+  .doc{max-width:720px;margin:0 auto;padding:10px 20px 40px}
+  .doc h2{margin-top:30px;font-size:1.2rem}
+  .doc p,.doc li{color:#e4dafc}
+  .doc li{margin:6px 0}
+</style>
+</head>
+<body>
+<header class="topbar"><a class="logo" href="./" style="text-decoration:none">VYB<span>O</span>RA</a><a class="chip-btn" href="./" style="text-decoration:none">← Back to the app</a></header>
+<main class="doc">
+  <div class="eyebrow">PRIVACY &amp; TERMS</div>
+  <h1>Plain-language privacy and terms</h1>
+  <p class="small">Last updated: December 25, 2026</p>
+
+  <h2>What VYBORA is</h2>
+  <p>VYBORA is an entertainment quiz. Results, reports, Daily Vibes and Vibe Matches are for fun and self-reflection. They are not a psychological assessment, diagnosis or professional advice.</p>
+
+  <h2>What stays on your device</h2>
+  <p>Your answers, results, nickname, matches, streak and VYBORA+ pass are saved only in your own browser (local storage). VYBORA has no accounts, and the app does not send your answers to us. Clearing your browser data — or tapping <b>Delete my VYBORA data</b> on the Plus screen — removes them.</p>
+
+  <h2>Vibe Match links</h2>
+  <p>When you share your Vibe Match link, the link itself contains your nickname and your result so your friend's app can compare. Anyone you send the link to can see that information, so share it with people you choose.</p>
+
+  <h2>If you buy VYBORA+</h2>
+  <ul>
+    <li>You pay through a payment service (for example GCash, Maya or a card payment page). That service handles your payment details under its own privacy policy. We never see your card number or e-wallet PIN.</li>
+    <li>To confirm your payment and send your unlock link, we receive the information you give us: your name or nickname, how to reach you (for example your Facebook Messenger account), the amount and the payment reference.</li>
+    <li>We use it only to issue and support your pass and to keep the business records the law requires. We don't sell it.</li>
+    <li>Your unlock link contains your nickname, your pass type, its end date and your referral code (plus the code you used, if any), and it is digitally signed so it can't be altered. It never contains your GCash or Maya number.</li>
+  </ul>
+
+  <h2>Referral program</h2>
+  <ul>
+    <li>Each VYBORA+ pass includes your own referral code inside your unlock link. When someone opens your referral link, the code is saved only in their browser.</li>
+    <li>To run the program we keep, in our private records (not in this app): the code owner's nickname and GCash or Maya number, the nickname and number of each friend who buys with a code, the pass bought, the date, and rewards, credits and cash-outs.</li>
+    <li>We use this only to add bonus days, pay rewards, stop self-referrals and duplicate rewards, and keep business records. We don't sell it or show your number to other members.</li>
+    <li>See the <a href="referral.html">Referral Program Terms</a> for how rewards work.</li>
+  </ul>
+
+  <h2>Hosting and other services</h2>
+  <p>The company that hosts this website may log basic technical information, such as IP addresses, to keep its service secure. If you contact us on Facebook or Messenger, Meta's own policies apply to those messages.</p>
+
+  <h2>Your rights</h2>
+  <p>Under the Philippine Data Privacy Act of 2012, you can ask to see, correct or delete the personal information we hold about you. Contact us using the details below.</p>
+
+  <h2>VYBORA+ pass terms</h2>
+  <ul>
+    <li>A pass is a one-time payment for the period shown (for example 7 days, 30 days or lifetime). Passes do not renew automatically.</li>
+    <li>Your unlock link is for your personal use. Please don't post or share it — links that are shared publicly may be turned off.</li>
+    <li>Lifetime passes last for as long as VYBORA operates.</li>
+    <li>If your link doesn't work, message us and we'll fix it or refund you.</li>
+    <li>If you're under 18, please ask a parent or guardian before buying.</li>
+    <li>We may update these terms. The date at the top shows the latest version.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p id="contact">Message us on our Facebook Page.</p>
+  <p><a href="./">← Back to VYBORA</a></p>
+</main>
+<script src="config.js"></script>
+<script>
+(function () {
+  var c = window.VYBORA_CONFIG || {}, el = document.getElementById('contact');
+  var ok = function (u) { return typeof u === 'string' && /^https:\/\/[^\s"'<>]+$/i.test(u.trim()); };
+  var email = (c.contactEmail || '').trim();
+  el.textContent = '';
+  if (email && /^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]+$/.test(email)) {
+    el.append('Email: ');
+    var a = document.createElement('a'); a.href = 'mailto:' + email; a.textContent = email; el.append(a);
+  }
+  if (ok(c.facebookPageUrl)) {
+    if (el.childNodes.length) el.append(' · ');
+    var f = document.createElement('a'); f.href = c.facebookPageUrl.trim(); f.textContent = 'Our Facebook Page'; f.rel = 'noopener'; el.append(f);
+  }
+  if (!el.childNodes.length) el.textContent = 'Message us on our Facebook Page.';
+})();
+</script>
+</body>
+</html>
